@@ -89,6 +89,21 @@ function Projects({ id }) {
 
       </div>
 
+      <div className="projects-fiverr">
+
+        <p>
+          Like what you see? Need a website?
+        </p>
+
+        <a
+          href="https://www.fiverr.com/juizpapi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Hire Me on Fiverr
+        </a>
+
+      </div>
 
     </section>
 

@@ -66,6 +66,16 @@ function HomePage() {
     </button>
   </a>
 
+<a
+  href="https://www.fiverr.com/juizpapi"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <button>
+    Hire Me on Fiverr
+  </button>
+</a>
+
 </div>
         </div>
 

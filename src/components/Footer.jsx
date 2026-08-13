@@ -1,5 +1,6 @@
 import "../css/footer.css";
 import { FaGithub, FaLinkedin, FaTwitter, FaInstagram } from "react-icons/fa6";
+import fiverr from "../assets/icons/fiverr.svg";
 
 function Footer() {
   return (
@@ -41,6 +42,15 @@ function Footer() {
             <a href="https://www.instagram.com/juizpapi" target="_blank">
               <FaInstagram />
             </a>
+
+            <a
+  href="https://www.fiverr.com/juizpapi"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Fiverr"
+>
+  <img src={fiverr} alt="Fiverr" />
+</a>
 
           </div>
 
