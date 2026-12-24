@@ -50,15 +50,11 @@ function HomePage() {
 
  <div className="hero-buttons">
 
-  <button
-    onClick={() =>
-      document.getElementById("projects").scrollIntoView({
-        behavior: "smooth",
-      })
-    }
-  >
+ <a href="#projects">
+  <button>
     View Projects
   </button>
+</a>
 
   <a href={cv} download="Michael_Adeyemi_CV.pdf">
     <button>
