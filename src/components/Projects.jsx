@@ -3,6 +3,16 @@ import "../css/projects.css";
 function Projects({ id }) {
   const projects = [
     {
+      title: "Bloomhaven Online Learning",
+      description:
+        "A personalized online tutoring platform for ages 3–18 featuring structured programs, program flyers, classroom video highlights, tutor profiles, parent testimonials, and WhatsApp enrollment.",
+      tech:
+        "Next.js, React, Tailwind CSS, MongoDB",
+      demo:
+        "https://www.bloomhavenlearning.com/",
+      githubText: "Priv Rep"
+    },
+    {
       title: "Come Again Restaurant",
       description:
         "A full-stack restaurant ordering platform with authentication, online payments, admin management and customer reviews.",
